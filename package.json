@@ -43,7 +43,7 @@
     "ansi-escapes": "7.3.0",
     "ansi-styles": "7.0.0",
     "monocart-coverage-reports": "3.3.2",
-    "tstyche": "7.2.5"
+    "tstyche": "8.0.0"
   },
   "engines": {
     "node": ">=20"
