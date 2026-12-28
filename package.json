@@ -42,7 +42,7 @@
     "@biomejs/biome": "2.6.12",
     "ansi-escapes": "7.3.0",
     "ansi-styles": "7.0.0",
-    "monocart-coverage-reports": "3.3.2",
+    "monocart-coverage-reports": "3.3.3",
     "tstyche": "8.0.0"
   },
   "engines": {
